@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: beige;
+}
+
+/* Navbar*/
+.navbar {
+    display: flex;
+    background-color: gray;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    align-content: center
+}
+
+.navbar a {
+    font-family: sans-serif;
+    font-weight: bold;
+    color: aliceblue;
+    padding: 10px;
+    justify-content: space-between;
+    text-decoration: none;
+
+}
+
+
+
+
+img {
+    width: 374px;
+    height: 542px;
+
+}
+
+.heading {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    color: gray;
+}
+
+.nam {
+    display: flex;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 40px;
+}
+
+#about {
+    text-align: center;
+    font-size: 22px;
+}
+
+#skill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-size: 22px;
+    list-style-type: circle;
+}
+
+#project {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-size: 22px;
+    list-style-type: circle;
+}
+
+#contact {
+    text-align: center;
+    font-size: 22px;
+
+}
