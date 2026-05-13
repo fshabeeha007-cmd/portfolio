@@ -75,8 +75,19 @@ img {
     list-style-type: circle;
 }
 
-#contact {
+/* #contact {
     text-align: center;
     font-size: 22px;
 
+} */
+.abc{
+    display: flex;
+    text-align:center;
+    align-items: center;
+    padding: 50px;
+    margin-left: 400px;
+}
+.msg{
+width: auto;
+height: 100px;
 }
